@@ -415,6 +415,7 @@ It makes it easier for new people to find this repository.
 | [SQLBolt](https://sqlbolt.com/) | A series of interactive lessons and exercises designed to help you quickly learn SQL right in your browser. |
 | [iCodeThis](https://icodethis.com/) | Daily projects you can build to improve your coding skills! |
 | [SQL ZOO](https://sqlzoo.net/wiki/SQL_Tutorial)                 | SQLZoo is an interactive online learning platform that offers tutorials and exercises on SQL queries and database management, helping users improve their SQL skills. |
+| [Indentwise](https://learn.steadypathcompany.com/sql/) | 13 free Beginner SQL lessons that run in the browser with SQLite. Each query is checked, and no sign-up is required. Intermediate and Advanced levels are paid. |
 
 ## YouTube Channels
 
