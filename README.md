@@ -325,6 +325,7 @@ It makes it easier for new people to find this repository.
 | :--- | :--- |
 | [Django Secret Key Generator](https://miniwebtool.com/django-secret-key-generator/) | Django secret key generator |
 | [mockaroo](https://mockaroo.com/) | Data Generator |
+| [DataSimula](https://datasimula.com/) | Generate repeatable, linked test fixtures in the browser. |
 | [JSON Generator](https://next.json-generator.com/) | Data Generator |
 | [Favicon Generator](https://realfavicongenerator.net/) | Favicon Generator. |
 | [Free Favicon Maker](https://formito.com/tools/favicon) | Free favicon maker |
