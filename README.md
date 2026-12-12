@@ -69,6 +69,7 @@ It makes it easier for new people to find this repository.
 
 | Resource | Description |
 | :--- | :--- |
+| [FairValid](https://fairvalid.com/help/api) | Email verification API for supplied addresses and bulk lists; account required, with 300 shared free credits monthly and paid usage above the allowance. |
 | [JSON Placeholder](https://jsonplaceholder.typicode.com/) | Free fake API for testing and prototyping. |
 | [Open Trivia Database](https://opentdb.com/) | Free to use, user-contributed trivia question database. 4,102 verified questions. |
 | [OpenWeather](https://openweathermap.org/guide) | Weather data in a fast and easy-to-use way |
