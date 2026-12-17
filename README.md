@@ -275,7 +275,8 @@ It makes it easier for new people to find this repository.
 | [freepik](https://www.freepik.com) | Create great designs, faster  |
 | [Pixabay](https://pixabay.com/) | Stunning royalty-free images & royalty-free stock |
 | [Pexels](https://www.pexels.com) | The best free stock photos, royalty free images & videos shared by creators. |
-| [Unsplash](https://unsplash.com/) | The internet’s source for visuals. Powered by creators everywhere. |
+| [Unsplash](https://unsplash.com/) | The internet’s source for visuals. Powered by creators everywhere |
+| [DesignSttock](https://designsttock.com) | Free wallpapers, stock images and vector icon sets for commercial use, no attribution required. |
 
 ## Developer Tools
 
